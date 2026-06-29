@@ -8,6 +8,8 @@ namespace Hotel_system_BackEnd
 
         public static void Registorguest(List<Guest> guests)
         {
+
+            //user input data
             Console.WriteLine("Enter guest name");
             string guestName = Console.ReadLine();
 
@@ -23,8 +25,10 @@ namespace Hotel_system_BackEnd
             Console.WriteLine("Enter the registration Date");
             string registrationDate = Console.ReadLine();
 
+            //system generated room id
             int guestId = int.Parse(Console.ReadLine());
-
+            
+            //Add guest
             context.guests.Add
                 (new Guest
                 {
@@ -39,6 +43,27 @@ namespace Hotel_system_BackEnd
             Console.WriteLine($"Guest registor successflly , gustId : {guestId}");
         }
 
+        public static void ViewAllRoomAvailable(List<Room> rooms)
+        {
+            //search to see all available room in the list
+            var roomsAvailable = context.rooms.Where(r => r.isAvailable);
+
+            //check if any room available (retuen false / true ) -- validation
+            if (!roomsAvailable.Any())
+            {
+                Console.WriteLine("No rooms available");
+                return;
+            }
+
+            // if room available print details
+            foreach (Room room in roomsAvailable)
+            {
+                Console.WriteLine($"Room id : {room.roomId} | Room Number: {room.roomNumber}|" +
+                    $"Room type : {room.roomType} | Floor number: {room.floorNumber} | " +
+                    $"Night price : {room.nightlyPrice} | Status : {room.isAvailable}");
+            }
+        }
+
           public static HotelContext context = new HotelContext()
         {
             bookings = new List<Booking>(),
@@ -46,6 +71,8 @@ namespace Hotel_system_BackEnd
             guests = new List<Guest>(),
             rooms = new List<Room>(),
         };
+        
+
         static void Main(string[] args)
         {
             bool exit = false;
@@ -54,11 +81,14 @@ namespace Hotel_system_BackEnd
             while(exit == false)
             {
                 Console.WriteLine("1. Registor guest");
+                Console.WriteLine("2. View all rooms available");
 
                 switch(option)
                 {
                     case 1: Registorguest(context.guests); break;
-                        
+                    case 2: ViewAllRoomAvailable(context.rooms); break;
+
+
                 }
 
             }

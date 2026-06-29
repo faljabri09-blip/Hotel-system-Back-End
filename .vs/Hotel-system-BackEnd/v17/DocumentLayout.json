@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|solutionrelative:hotel-system-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|c:\\users\\fatma aljabri\\documents\\back-end\\hotel-system-backend\\hotel-system-backend\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|solutionrelative:hotel-system-backend\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|c:\\users\\fatma aljabri\\documents\\back-end\\hotel-system-backend\\hotel-system-backend\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|solutionrelative:hotel-system-backend\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -28,7 +32,7 @@
               "RelativeDocumentMoniker": "Hotel-system-BackEnd\\Program.cs",
               "ToolTip": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\Hotel-system-BackEnd\\Program.cs",
               "RelativeToolTip": "Hotel-system-BackEnd\\Program.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAA5wCYAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC0AAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-28T04:48:44.253Z",
               "IsPinned": true,
@@ -37,6 +41,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\Hotel-system-BackEnd\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "Hotel-system-BackEnd\\Models\\Room.cs",
+              "ToolTip": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\Hotel-system-BackEnd\\Models\\Room.cs",
+              "RelativeToolTip": "Hotel-system-BackEnd\\Models\\Room.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:53:35.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Guest.cs",
               "DocumentMoniker": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\Hotel-system-BackEnd\\Models\\Guest.cs",
               "RelativeDocumentMoniker": "Hotel-system-BackEnd\\Models\\Guest.cs",
