@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|c:\\users\\fatma aljabri\\documents\\back-end\\hotel-system-backend\\hotel-system-backend\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|solutionrelative:hotel-system-backend\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|c:\\users\\fatma aljabri\\documents\\back-end\\hotel-system-backend\\hotel-system-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99DE6796-8595-4503-9CA9-C6A33B16409F}|Hotel-system-BackEnd\\Hotel-system-BackEnd.csproj|solutionrelative:hotel-system-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\Hotel-system-BackEnd\\Models\\Guest.cs",
+              "RelativeDocumentMoniker": "Hotel-system-BackEnd\\Models\\Guest.cs",
+              "ToolTip": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\Hotel-system-BackEnd\\Models\\Guest.cs",
+              "RelativeToolTip": "Hotel-system-BackEnd\\Models\\Guest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T04:52:25.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\Hotel-system-BackEnd\\Program.cs",
+              "RelativeDocumentMoniker": "Hotel-system-BackEnd\\Program.cs",
+              "ToolTip": "C:\\Users\\Fatma ALjabri\\Documents\\Back-end\\Hotel-system-BackEnd\\Hotel-system-BackEnd\\Program.cs",
+              "RelativeToolTip": "Hotel-system-BackEnd\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T04:48:44.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
